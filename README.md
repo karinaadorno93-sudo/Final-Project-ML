@@ -28,6 +28,8 @@ The project aims to reproduce the paper’s ABC inventory classification using a
 
 ## Individual Contribution
 
-The proposed extension compares the reproduced GMM with K-Means using the same 47 SKUs, features, preprocessing, and number of clusters. The comparison uses the **Silhouette Score** and **Davies–Bouldin Index** to assess cluster quality.
+The project compares the reproduced Gaussian Mixture Model (GMM) with K-Means using the same 47 inventory items, the same three normalized features, and three clusters for each model.
 
-After aligning the cluster labels, the analysis examines which SKUs change groups and how those changes could affect inventory priorities.
+The Silhouette Score measures how closely items fit within their own cluster and how well the clusters are separated. Higher scores indicate better-defined clusters.
+
+After matching the cluster labels across models, the analysis identifies which inventory items are assigned to different groups and discusses how these changes could affect inventory priorities.
