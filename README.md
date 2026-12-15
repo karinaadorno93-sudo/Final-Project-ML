@@ -33,3 +33,26 @@ The project compares the reproduced Gaussian Mixture Model (GMM) with K-Means us
 The Silhouette Score measures how closely items fit within their own cluster and how well the clusters are separated. Higher scores indicate better-defined clusters.
 
 After matching the cluster labels across models, the analysis identifies which inventory items are assigned to different groups and discusses how these changes could affect inventory priorities.
+
+## Results
+
+| Model | Silhouette Score |
+|---|---:|
+| Reproduced GMM | 0.36221 |
+| K-Means | 0.40399 |
+
+The reproduced GMM recovered the published assignments for all 47 SKUs.
+K-Means improved the Silhouette Score by 0.04178. After aligning the
+cluster labels, both models assigned 44 of 47 SKUs to corresponding
+groups, with an Adjusted Rand Index of 0.807. The 3D comparison highlights
+the three items that changed groups: SKUs 9, 12, and 23.
+
+## How to Run
+
+1. Install the project dependencies with `pip install -r requirements.txt`.
+2. Place `Hospital inventory.csv` and `paper_gmm_labels.csv` in the same
+   directory as the notebook.
+3. Open the notebook in Jupyter and run all cells from top to bottom.
+
+The inventory values and the published GMM assignments come from Table 1
+of Zowid et al. (2019).
